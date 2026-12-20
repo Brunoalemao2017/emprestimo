@@ -1,0 +1,6 @@
+{
+  "name": "CrediZap — Empréstimos e WhatsApp",
+  "description": "Cadastre clientes, gerencie empréstimos com cálculo de juros e envie comprovantes e cobranças direto para o WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
